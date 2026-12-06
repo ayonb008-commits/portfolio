@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayon Barua – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Ayon Barua</a>
+    <button class="icon-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark theme">◐</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Hi, I’m Ayon.<br>I build things with code.</h1>
+    <p>I’m a Computer &amp; Communication Engineering student who enjoys Java, clean web pages and solving problems one small step at a time.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About me</h2>
+        <p>I’m currently studying CCE and learning how software and communication systems work together. I like turning lab experiments and ideas into small, working programs.</p>
+        <p>Right now I’m focused on Java and object-oriented programming, and I’m building my web development skills with HTML, CSS and JavaScript.</p>
+      </div>
+      <ul class="facts">
+        <li><span>Studying</span> CCE</li>
+        <li><span>Based in</span> Chattogram</li>
+        <li><span>Learning</span> Java, Web</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="chips">
+        <li>Java</li><li>OOP</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>Problem solving</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Inheritance in Java</h3>
+          <p>Lab programs on single, multilevel and hierarchical inheritance with constructors and access modifiers.</p>
+          <span class="tags">Java · OOP</span>
+          <a href="#" aria-label="View Inheritance in Java project">View project</a>
+        </article>
+        <article class="card">
+          <h3>Personal Portfolio</h3>
+          <p>This site: a responsive, single-page portfolio with a light and dark theme.</p>
+          <span class="tags">HTML · CSS · JavaScript</span>
+          <a href="#" aria-label="View Personal Portfolio project">View project</a>
+        </article>
+        <article class="card">
+          <h3>Your next project</h3>
+          <p>Add a short description of what you built and what you learned from it.</p>
+          <span class="tags">Add tags here</span>
+          <a href="#" aria-label="View next project">View project</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hello? Send me an email and I’ll reply as soon as I can.</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:you@example.com">Email me</a>
+        <a class="btn" href="#">GitHub</a>
+        <a class="btn" href="#">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> Ayon Barua. All rights reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
